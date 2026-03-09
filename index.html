@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Goose: Dutch Dash</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Windmills. Tulips. Controlled chaos.</p>
+          <h1>Flappy Goose: Dutch Dash</h1>
+          <p class="subcopy">
+            Launch a determined goose through a low-flying run over canal houses and
+            tulip fields. Dodge spinning windmills. If you clip one, it goes out in a
+            shower of glorious debris.
+          </p>
+          <div class="hud-panel">
+            <div>
+              <span class="hud-label">Controls</span>
+              <strong>Space / Click / Tap</strong>
+            </div>
+            <div>
+              <span class="hud-label">Objective</span>
+              <strong>Survive the Dutch gauntlet</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-frame">
+          <canvas id="game" width="480" height="720" aria-label="Flappy Goose game"></canvas>
+          <div class="game-overlay" id="overlay">
+            <div class="overlay-card">
+              <p class="overlay-kicker" id="overlay-kicker">Amsterdam Airspace</p>
+              <h2 id="overlay-title">Tap to Launch</h2>
+              <p id="overlay-text">
+                Fly through the windmills, keep your beak up, and try not to turn into a
+                fireworks display.
+              </p>
+              <button id="action-button" type="button">Start Run</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
